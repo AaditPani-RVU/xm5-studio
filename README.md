@@ -67,16 +67,20 @@
 ```mermaid
 flowchart LR
     subgraph Players["🎵 Any player"]
-        S[Spotify]
-        A[Apple Music]
-        O[YouTube · browsers · …]
+        S["Spotify"]
+        A["Apple Music"]
+        O["YouTube, browsers, ..."]
     end
     subgraph Engine["XM5 Studio"]
-        NP[Now playing] --> G[Genre classifier] --> P[Preset]
-        P --> EQ["10-band EQ<br/>+ Clear Bass + limiter"]
+        NP["Now playing"] --> G["Genre classifier"] --> P["Preset"]
+        P --> EQ["10-band EQ + Clear Bass + limiter"]
+        HC["Headphone control"]
     end
-    Players --> EQ --> XM5(("🎧 WH-1000XM5"))
-    XM5 <-. "Bluetooth control link<br/>(NC · ambient · battery)" .-> Engine
+    S --> EQ
+    A --> EQ
+    O --> EQ
+    EQ --> XM5(("🎧 WH-1000XM5"))
+    HC <-.->|"Bluetooth: NC, ambient, battery"| XM5
 ```
 
 | | 🍎 macOS | 🤖 Android |
