@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>XM5 Studio</string>
+	<key>CFBundleExecutable</key>
+	<string>XM5Studio</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>studio.xm5.XM5Studio</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>XM5 Studio</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.music</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.2</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>XM5 Studio captures the audio your apps play so it can apply your EQ before it reaches your headphones. Audio is processed on this Mac only and is never recorded or sent anywhere.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>XM5 Studio talks to your Sony headphones over Bluetooth so you can switch noise cancelling and ambient sound and see the battery level. Nothing is sent anywhere else.</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>XM5 Studio controls the Music app to show what's playing and to play, pause and skip tracks.</string>
+</dict>
+</plist>
